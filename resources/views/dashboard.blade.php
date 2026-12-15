@@ -8,7 +8,7 @@
         <div>
 
             <h2 class="text-xl font-bold text-white">
-                Sistema de Gestão de Turmas
+                Sistema de Gestão de Turmas V1.0
             </h2>
 
             <h1 class="mt-1 text-2xl font-bold text-white sm:text-3xl">
